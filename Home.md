@@ -1,1 +1,1 @@
-![Go Corona: COVID-19 Tracker](https://lh6.googleusercontent.com/QRmqJ-Lmh6JWHnTBvxXPn5WAbxcZjeQe1uz87V3nELFkTlb0DCjq34oydTRf1lMQM45IOlK841F0iXVdJl1Yr7DkJNsWclUkRm5U-Sym8T2xSj1xL3So=w1280)Welcome to the GoCorona wiki!
+![Go Corona: COVID-19 Tracker](https://drive.google.com/file/d/1u3FLgjRHX1X2Asw_5nL0Nl0SqAqEFJKA/view?usp=sharing)
